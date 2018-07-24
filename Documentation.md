@@ -4,17 +4,17 @@ Handles speech recognition part using kinect and microsoft speech sdk
 
 ### Enum
 * **enum Action**
-* * ActionDrink
-* * ActionFood
-* * ActionBowl
-* * ActionScoop
-* * ActionStop
-* * ActionReset
-* * ActionNone
+  * ActionDrink
+  * ActionFood
+  * ActionBowl
+  * ActionScoop
+  * ActionStop
+  * ActionReset
+  * __ActionNone__
 
 ### External
 * **extern Action ActionsForJaco** : Communication between threads to determine which action is required currently
-* **extern IKinectSensor* m_pKinectSensor** : Kinect Object
+* ** extern IKinectSensor* m_pKinectSensor ** : Kinect Object
 
 ### Methods
 #### Public

@@ -1,6 +1,6 @@
-UW Stout REU: Robotics 2018
+# UW Stout REU: Robotics 2018
 
-Group:
-Sujay Bajracharya
-Derek Belsky
-Ben Klave
+## Group:
+* Sujay Bajracharya
+* Derek Belsky
+* Ben Klave

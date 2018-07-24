@@ -4,3 +4,6 @@
 * Sujay Bajracharya
 * Derek Belsky
 * Ben Klave
+
+## Documentation
+[Documentation](https://github.com/sujaymanb/StoutREU/wiki/Documentation)

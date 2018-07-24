@@ -13,8 +13,8 @@ Handles speech recognition part using kinect and microsoft speech sdk
   * ActionNone
 
 ### External
-* extern Action ActionsForJaco : Communication between threads to determine which action is required currently
-* extern IKinectSensor* m_pKinectSensor : Kinect Object
+* **extern Action ActionsForJaco** : Communication between threads to determine which action is required currently
+* **extern IKinectSensor\* m_pKinectSensor** : Kinect Object
 
 ### Methods
 #### Public

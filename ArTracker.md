@@ -1,6 +1,12 @@
 ## ArTracker
 Uses opencv contrib module aruco library to detect ar markers and deal with them
 
+### Defines
+* **armMarkerId** : default 0.  Marker ID for the arm (make sure it matches the id for whatever marker you use)
+* **bowlMarkerId** : default 1.  Marker ID for bowl.
+* **cColorWidth** : 1920.  Width of color frame from kinect.
+* **cColorHeight** : 1080.  Height of color frame from kinect.
+
 ### Memberes
 * **const float arucoSquareDimensions** : constant to set size of ar marker.  default: 0.066f (meters)
 * **IColorFrameReader\* reader** : Gets color frames from the kinect

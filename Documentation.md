@@ -32,14 +32,14 @@ Handles speech recognition part using kinect and microsoft speech sdk
 
 ### Members
 #### Private
-* static LPCWSTR GrammarFileName : grammar file path
-* HWND m_hWnd : for windows dialog window
-* IAudioBeam* m_pAudioBeam : audio beam from kinect
-* IStream* m_pAudioStream : IStream derived from audio beam used to read audio samples
-* KinectAudioStream* m_p16BitAudioStream : Convert audio stream
-* WAITABLE_HANDLE m_hSensorNotification : handle for sensor notifications
-* ISpStream* m_pSpeechStream : Stream given to speech recog engine
-* ISpRecognizer* m_pSpeechRecognizer : The speech recognizer object
-* ISpRecoContext* m_pSpeechContext : Speech recognizer context
+* **static LPCWSTR GrammarFileName** : grammar file path
+* **HWND m_hWnd** : for windows dialog window
+* **IAudioBeam\* m_pAudioBeam** : audio beam from kinect
+* **IStream* m_pAudioStream** : IStream derived from audio beam used to read audio samples
+* **KinectAudioStream\* m_p16BitAudioStream** : Convert audio stream
+* **WAITABLE_HANDLE m_hSensorNotification** : handle for sensor notifications
+* **ISpStream\* m_pSpeechStream** : Stream given to speech recog engine
+* **ISpRecognizer\* m_pSpeechRecognizer** : The speech recognizer object
+* **ISpRecoContext\* m_pSpeechContext** : Speech recognizer context
 * **ISpRecoGrammar\* m_pSpeechGrammar** : Speech grammar
-* HANDLE m_hSpeechEvent : Event triggered when speech is detected
+* **HANDLE m_hSpeechEvent** : Event triggered when speech is detected

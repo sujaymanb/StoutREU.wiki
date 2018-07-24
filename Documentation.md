@@ -41,5 +41,5 @@ Handles speech recognition part using kinect and microsoft speech sdk
 * ISpStream* m_pSpeechStream : Stream given to speech recog engine
 * ISpRecognizer* m_pSpeechRecognizer : The speech recognizer object
 * ISpRecoContext* m_pSpeechContext : Speech recognizer context
-* ISpRecoGrammar* m_pSpeechGrammar : Speech grammar
+* **ISpRecoGrammar\* m_pSpeechGrammar** : Speech grammar
 * HANDLE m_hSpeechEvent : Event triggered when speech is detected

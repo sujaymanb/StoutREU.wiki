@@ -1,1 +1,1 @@
-Welcome to the StoutREU wiki!
+UW Stout REU: Robotics 2018

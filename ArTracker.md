@@ -7,7 +7,7 @@ Uses opencv contrib module aruco library to detect ar markers and deal with them
 * **cColorWidth** : 1920.  Width of color frame from kinect.
 * **cColorHeight** : 1080.  Height of color frame from kinect.
 
-### Memberes
+### Members
 * **const float arucoSquareDimensions** : constant to set size of ar marker.  default: 0.066f (meters)
 * **IColorFrameReader\* reader** : Gets color frames from the kinect
 

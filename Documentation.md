@@ -16,3 +16,6 @@ For the kinova sdk, the following files are needed (windows only):
 * CommunicationLayerWindows.dll
 * CommandLayerEthernet.dll
 * CommunicationLayerEthernet.dll
+
+# Aruco Markers
+The markers we are using are 0.066 m.  If you print out your own markers, make sure to measure it precisely and change the size in the ArTracker.h header. We are using the DICT_4X4_50 dictionary for the markers.  Make sure to use the correct ID markers or change them in the header file.

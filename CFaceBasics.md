@@ -68,7 +68,7 @@ based on the microsoft FaceBasics example source code.  Does face tracking, gest
 * **ID2D1Factory\* m_pD2DFactory** : For direct2d GUI drawing
 * **RGBQUAD\* m_pColorRGBX** : frame for direct2d GUI drawing
 * **CameraSpacePoint\* cameraSpacePoints** : points mapped from color space to camera space
-* **IMultiSourceFrameReade\r* m_pMultiSourceFrameReader** : multi source frame reader (color and depth)
+* **IMultiSourceFrameReader\* m_pMultiSourceFrameReader** : multi source frame reader (color and depth)
 * **UINT16\* pDepthBuffer** : stores depth frame (for mapping)
 * **int nColorWidth** : stores Width of received color frame from description (to check)
 * **int nColorHeight** : stores Height of received color frame from description (to check)

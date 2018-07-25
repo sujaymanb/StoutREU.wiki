@@ -27,6 +27,8 @@ based on the microsoft FaceBasics example source code.  Does face tracking, gest
   * StopAllMovement
 
 ### Constant
+* **static const int cDepthWidth** : 512.  Width of Kinect depth frame
+* **static const int cDepthHeight** : 424. Height of Kinect depth frame
 * **static const int cColorWidth** : 1920.  Width of kinect color frame
 * **static const int cColorHeight** : 1080.  height of kinect color frame
 
@@ -48,6 +50,7 @@ based on the microsoft FaceBasics example source code.  Does face tracking, gest
 * **HRESULT UpdateBodyData(IBody\*\* ppBodies)** : update body data. ppBodies is the pointer for body data
 * **bool SetStatusMessage(_In_z_ WCHAR\* szMessage, ULONGLONG nShowTimeMsec, bool bForce)** : set the message in status bar of the window
 * **InterpretSpeechAndGestures(DetectionResult faceProperties[], CameraSpacePoint mouthPoints[], int iFace, JacoArm& arm)** : Main arm function checks. Check gesture information and commands from speeech to move arm if valid command is detected
+* **HRESULT MapColorToCameraCoordinates(const ColorSpacePoint& colorsps, CameraSpacePoint& camerasps)** : Map color space point to camera space.
 
 ### Members
 #### private
@@ -58,13 +61,19 @@ based on the microsoft FaceBasics example source code.  Does face tracking, gest
 * **ULONGLONG m_nNextStatusTime** : 
 * **DWORD m_nFramesSinceUpdate** :
 * **ICoordinateMapper\* m_pCoordinateMapper** : Coordinate mapper object for kinect (convert between color, depth and camera frames)
-* **IColorFrameReader\* m_pColorFrameReader** : Reads color frames from kinect
 * **IBodyFrameReader\* m_pBodyFrameReader** : reads body joint frames from kinect
 * **IFaceFrameSource\* m_pFaceFrameSources[BODY_COUNT]** : face frames for number of bodies (BODY_COUNT)
 * **IFaceFrameReader\* m_pFaceFrameReaders[BODY_COUNT]** : read face information
 * **ImageRenderer\* m_pDrawDataStreams** : For direct2d GUI drawing
 * **ID2D1Factory\* m_pD2DFactory** : For direct2d GUI drawing
 * **RGBQUAD\* m_pColorRGBX** : frame for direct2d GUI drawing
+* **CameraSpacePoint\* cameraSpacePoints** : points mapped from color space to camera space
+* **IMultiSourceFrameReade\r* m_pMultiSourceFrameReader** : multi source frame reader (color and depth)
+* **UINT16\* pDepthBuffer** : stores depth frame (for mapping)
+* **int nColorWidth** : stores Width of received color frame from description (to check)
+* **int nColorHeight** : stores Height of received color frame from description (to check)
+* **int nDepthWidth** : stores Width of received depth frame from description (to check)
+* **int nDepthHeight** : stores height of received depth frame from description (to check)
 * **bool armMovingFlag** : not used right now
 * **int mouthOpenCounter[BODY_COUNT]** : counter for BODY_COUNT bodies to check if mouth is open
 * **int eyesClosedCounter[BODY_COUNT]** : counter for BODY_COUNT bodies to check if eyes are closed
